@@ -15,8 +15,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "CWasmOffice",
-            url: "https://github.com/elliothux/wasmoffice/releases/download/v0.0.5/WasmOffice.xcframework.zip",
-            checksum: "1a0c529c893d99a39efc9d8163a4c75351fdd47cca0a9be36365cb66f89493a2"
+            url: "https://github.com/elliothux/wasmoffice/releases/download/v0.0.6/WasmOffice.xcframework.zip",
+            checksum: "afa9ec1a4ac6747b1129e1270c6486606f4366e5a66d28c2e0056fd88ddf7ed5"
         ),
         .target(
             name: "WasmOffice",
